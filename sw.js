@@ -1,5 +1,5 @@
 // 인터넷이 없어도 앱을 열 수 있게 저장해 둠. VERSION은 build.mjs가 올릴 때마다 새로 붙임
-const VERSION = 'we-v25771c2975';
+const VERSION = 'we-v7c8358b6eb';
 const SHELL = ['./', 'lock.js', 'app.bin', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-512.png',
   'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'];
 const TILES = 'we-tiles', MAX_TILES = 1500;
