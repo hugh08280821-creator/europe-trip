@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>서유럽 여행</title>
+<meta name="description" content="함께 가는 사람만 볼 수 있는 여행 앱이에요">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12161f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="서유럽">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<style id="lock-style">
+:root { color-scheme: light dark; --bg: #fff; --ink: #141a26; --ink-2: #4b5567; --line: #8a94a6; --cobalt: #1b4fb0; --on: #fff; --warn: #b3341f; }
+@media (prefers-color-scheme: dark) { :root { --bg: #12161f; --ink: #eef1f7; --ink-2: #aeb7c7; --line: #76819a; --cobalt: #9dbcff; --on: #101a30; --warn: #ff9d8a; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 "Pretendard Variable", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; }
+.lock { max-width: 420px; margin: 0 auto; padding: calc(72px + env(safe-area-inset-top, 0px)) 24px 40px; }
+.lock img { display: block; width: 56px; height: 56px; margin-bottom: 20px; }
+.lock h1 { margin: 0 0 8px; font-size: 24px; line-height: 1.35; }
+.lock p { margin: 0 0 24px; color: var(--ink-2); }
+.lock #lock-msg:empty { display: none; } .lock #lock-msg { margin: 12px 0 0; color: var(--warn); }
+.lock label { display: block; font-weight: 600; }
+.lock input { box-sizing: border-box; display: block; width: 100%; min-height: 50px; margin: 6px 0 12px; padding: 0 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--ink); font: inherit; }
+.lock button { width: 100%; min-height: 50px; border: 0; border-radius: 12px; background: var(--cobalt); color: var(--on); font: inherit; font-weight: 650; cursor: pointer; }
+.lock :focus-visible { outline: 3px solid var(--cobalt); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main class="lock" id="lock" hidden>
+  <img src="icon.svg" alt="">
+  <h1>받은 링크로 열어 주세요</h1>
+  <p>함께 가는 사람만 볼 수 있는 여행 앱이에요. 메시지로 받은 링크를 누르거나 아래에 붙여 넣으세요.</p>
+  <form id="lock-form"><label>링크<input name="link" inputmode="url" required autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+    <button type="submit">열기</button></form>
+  <p id="lock-msg" role="alert"></p>
+</main>
+<noscript>자바스크립트를 켜야 열 수 있어요.</noscript>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="lock.js"></script>
+</body>
+</html>
